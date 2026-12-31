@@ -1,0 +1,6 @@
+Copyright (c) 2026 NATHAN GLOVER. All rights reserved.
+
+You may download and use the official Faceplate releases
+for personal use. You may not copy, modify, redistribute
+or sell the source code, skins or artwork without written
+permission. Third-party components keep their own licences.
