@@ -4,7 +4,7 @@
 
 Faceplate is a skinnable volume and media popup for Windows 11. Press a volume or media key and a little retro player appears with your song, cover art, controls and a live visualiser. A few seconds later, it gets out of your way.
 
-![Faceplate's Yako skin, styled like a 90s car stereo](docs/screenshots/yako-amber.png)
+![Faceplate's Yako skin, styled like a 90s car stereo](yako-amber.png)
 
 ## Why?
 
@@ -23,35 +23,35 @@ A late-night 90s car stereo with a dot-matrix display and a proper volume dial, 
 
 | | |
 |---|---|
-| ![Yako in Champagne](docs/screenshots/yako-amber.png) | ![Yako in blue](docs/screenshots/yako-blue.png) |
+| ![Yako in Champagne](yako-amber.png) | ![Yako in blue](yako-blue.png) |
 
 ### Kurzwelle
 A vintage shortwave radio. The tuning scale is the visualiser and seek bar. The light behind the dial also syncs to bass/beat kicks. Taken inspiration from classic shortwave radios youd find in classic american muscle cars. Options are Walnut, Ivy, Oxblood, Petrol and Ebony 
 
 | | |
 |---|---|
-| ![Kurzwelle in walnut](docs/screenshots/kurzwelle-walnut.png) | ![Kurzwelle in Petrol](docs/screenshots/kurzwelle-teal.png) |
+| ![Kurzwelle in walnut](kurzwelle-walnut.png) | ![Kurzwelle in Petrol](kurzwelle-teal.png) |
 
 ### Ticket
 A gig ticket, badly printed on purpose for true immersion. The barcode is the seek bar, with the dots behind acting as a visualiser. Available in Flouro pink, Tangerine, Citron, Spearmint and Blackout.
 
 | | |
 |---|---|
-| ![Ticket in cream and blue](docs/screenshots/ticket-light.png) | ![Ticket in black and pink](docs/screenshots/ticket-dark.png) |
+| ![Ticket in cream and blue](ticket-light.png) | ![Ticket in black and pink](ticket-dark.png) |
 
 ### Factory
 Needle meters, chunky buttons and a knife switch, on a control panel that comes straight from COD Zombies. The knife switch acts as a mute button, with the dials syncing to volume level and audio waves. Variants come in Machine green, Bare steel, Signal yellow, Red oxide and Dynamo blue. 
 
 | | |
 |---|---|
-| ![Factory in green](docs/screenshots/factory-green.png) | ![Factory in rust red](docs/screenshots/factory-red.png) |
+| ![Factory in green](factory-green.png) | ![Factory in rust red](factory-red.png) |
 
 ### Knitted
 Your music, as a jumper. Because why not? Buttons are... buttons, and the seek bar is a little needle that sows in a line of wool as the song plays. The whole thing also unravels on animation play/startup. Anyway, jumper options are Fisherman, Oatmeal, Grandad, Bubblegum and Ugly Christmas!
 
 | | |
 |---|---|
-| ![Knitted in navy](docs/screenshots/knitted-navy.png) | ![Knitted in pink](docs/screenshots/knitted-pink.png) |
+| ![Knitted in navy](knitted-navy.png) | ![Knitted in pink](knitted-pink.png) |
 
 ## Features
 
