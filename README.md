@@ -4,7 +4,7 @@
 
 Faceplate is a skinnable volume and media popup for Windows 11. Press a volume or media key and a little retro player appears with your song, cover art, controls and a live visualiser. A few seconds later, it gets out of your way.
 
-![Faceplate's Yako skin, styled like a 90s car stereo](yako-amber.png)
+![Faceplate's Yako skin, styled like a 90s car stereo](faceplate-demo.gif)
 
 ## Why?
 
