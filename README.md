@@ -75,21 +75,6 @@ Faceplate isn't code signed (yet), so Windows may say it "protected your PC". If
 
 Right-click the tray icon to change settings (located by the little arrow "^" in the bottom right of your desktop taskbar - then look for the little stereo icon!)
 
-## Build it yourself
-
-You'll need [Node.js](https://nodejs.org), [Rust](https://rustup.rs) and the [Microsoft C++ Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/) with "Desktop development with C++".
-
-```powershell
-npm install
-npm run tauri dev
-```
-
-To build the installer:
-
-```powershell
-npm run tauri build -- --bundles nsis
-```
-
 ## Built with
 
 [Tauri 2](https://tauri.app), Rust and TypeScript
